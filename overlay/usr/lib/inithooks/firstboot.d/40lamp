@@ -1,4 +1,7 @@
 #!/bin/bash -e
+# reconfigure: no
+# reconfigure-title: Apache Startup
+# reconfigure-description: Start Apache after the first-boot certificate update.
 # Ensure Apache is running after the shared firstboot TLS certificate rotation.
 
 systemctl restart apache2.service
